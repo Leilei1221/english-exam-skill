@@ -1,0 +1,6 @@
+assets/考卷範本.docx
+assets/token.pickle
+assets/credentials.json
+__pycache__/
+*.pyc
+.DS_Store
